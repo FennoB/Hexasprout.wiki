@@ -1,5 +1,3 @@
-Welcome to the Hexasprout wiki!
-
 Aqui escribo algunas apuntes : 
 
 - Für die Zellen wäre eine Form schön, bei der man einfach an den Andockstellen eine Art Öffnung hat, 
