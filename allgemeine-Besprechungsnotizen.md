@@ -20,4 +20,5 @@ Aqui escribo algunas apuntes :
 - Wir sollten Tammo viel klarere Vorgaben machen, wenn wir ihn einen Sprite zeichnen lassen, so exakte Angabe von Pixeln
  und Format, svg geht ja zum Beispiel nicht
 
- 
+- Es wäre cool, wenn man den Bildschirm drehen kann, und das Spiel immer noch korrekt angezeigt wird, tendenziell ist dies 
+ auch einfach möglich, da die Spiellogik nichts mit dem Bildformat zu tun hat 
