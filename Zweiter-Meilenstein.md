@@ -10,3 +10,6 @@ Zur Diskussion stehende Punkte :
 - Die Zellen sollten mit all ihrer grundlegenden Funktionalität implementiert sein, so z.B das man eine Blattzelle anders
  an den Organismus anschließt als eine Stammzelle
 
+- Man sollte seine Rohstoffe während des Spiels sehen können
+
+- Rohstoffe müssen vom Spieler abgezogen werden, wenn dieser eine Zelle baut
