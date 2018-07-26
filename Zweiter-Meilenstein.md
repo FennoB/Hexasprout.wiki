@@ -13,3 +13,5 @@ Zur Diskussion stehende Punkte :
 - Man sollte seine Rohstoffe während des Spiels sehen können
 
 - Rohstoffe müssen vom Spieler abgezogen werden, wenn dieser eine Zelle baut
+
+- Zellen sollen mit Animationen direkt geladen werden
