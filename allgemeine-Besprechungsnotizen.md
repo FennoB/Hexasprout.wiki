@@ -22,3 +22,5 @@ Aqui escribo algunas apuntes :
 
 - Es wäre cool, wenn man den Bildschirm drehen kann, und das Spiel immer noch korrekt angezeigt wird, tendenziell ist dies 
  auch einfach möglich, da die Spiellogik nichts mit dem Bildformat zu tun hat 
+
+- Ich denke wir sollten uns entscheiden, Doppelklick oder Einfachklick, weil beides zusammen sich einfach nur weird anfühlt
