@@ -24,3 +24,6 @@ Aqui escribo algunas apuntes :
  auch einfach möglich, da die Spiellogik nichts mit dem Bildformat zu tun hat 
 
 - Ich denke wir sollten uns entscheiden, Doppelklick oder Einfachklick, weil beides zusammen sich einfach nur weird anfühlt
+
+- Ich habe eine große Architekturfrage, momentan würde man etwa im Touchmanager einfach eine Abfrage machen, welchen Typ  
+ eine Zelle hat, um dann ihr Spec abzurufen, aber das scheint mir irgendwie ziemlich unelegant, es wäre glaub ich besser wenn alle Zellen in ihrem Spec ein Interface implementieren, welches Aufgaben regelt, welche jede Zelle hat aber einfach bisschen anders aussehen 
